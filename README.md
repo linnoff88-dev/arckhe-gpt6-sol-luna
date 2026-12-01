@@ -2,9 +2,9 @@
 
 Pesquisa do lançamento de 22/09/2026, comparações e planejamento de integração.
 
-**[Abrir guia e simulador](https://linnoff88-dev.github.io/arckhe-gpt6-sol-luna/guia/)**
+**[Abrir guia e simulador](https://linnoff88-dev.github.io/arckhe-gpt6-sol-luna/guia/index.html)**
 
-**Idiomas:** [Português](https://linnoff88-dev.github.io/arckhe-gpt6-sol-luna/guia/) · [English](https://linnoff88-dev.github.io/arckhe-gpt6-sol-luna/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-gpt6-sol-luna/guia/es/)
+**Idiomas:** [Português](https://linnoff88-dev.github.io/arckhe-gpt6-sol-luna/guia/index.html) · [English](https://linnoff88-dev.github.io/arckhe-gpt6-sol-luna/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-gpt6-sol-luna/guia/es/)
 
 ![Capa GPT-6 Sol e Luna](capa/capa.png)
 
