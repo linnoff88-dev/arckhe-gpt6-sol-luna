@@ -242,7 +242,7 @@
   "5feceb66ffc86f38": "0",
   "4a44dc15364204a8": "10",
   "f5ca38f748a1d6ea": "20",
-  "bed1fd00193944e1": "git clone https://github.com/linnoff88-dev/gpt6-sol-luna.git\ncd gpt6-sol-luna\npython3 -m http.server 8080\n# Abre http://localhost:8080/guia/es/",
+  "bed1fd00193944e1": "git clone https://github.com/linnoff88-dev/arckhe-gpt6-sol-luna.git\ncd gpt6-sol-luna\npython3 -m http.server 8080\n# Abre http://localhost:8080/guia/es/",
   "069f70aea2846b51": "AutomationBench 1.0.6",
   "2f2b75c773f8ada5": "DeepSWE v1.1",
   "cfb038faca03f6aa": "OSWorld 2.0 offline",
